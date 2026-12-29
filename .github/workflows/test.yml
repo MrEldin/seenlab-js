@@ -29,5 +29,5 @@ jobs:
       - uses: actions/checkout@v7
       - uses: denoland/setup-deno@v2
       - uses: oven-sh/setup-bun@v2
-      - run: deno run --allow-net examples/server.mjs
+      - run: deno run --allow-net --allow-env examples/server.mjs
       - run: bun run examples/server.mjs
