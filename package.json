@@ -1,0 +1,180 @@
+{
+  "name": "seenlab",
+  "version": "1.0.0",
+  "description": "See the path to money on your site: visit, sign-up, paywall, trial, payment. For the browser, Node, Deno and Bun.",
+  "keywords": [
+    "analytics",
+    "conversion",
+    "funnel",
+    "paywall",
+    "saas",
+    "attribution",
+    "seenlab"
+  ],
+  "homepage": "https://seenlab.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrEldin/seenlab-js.git"
+  },
+  "bugs": "https://github.com/MrEldin/seenlab-js/issues",
+  "license": "MIT",
+  "author": "Seenlab (https://seenlab.io)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./cjs/node.cjs",
+  "module": "./src/browser.js",
+  "browser": "./src/browser.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "browser": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/browser.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/browser.cjs"
+        }
+      },
+      "deno": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/node.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/node.cjs"
+        }
+      },
+      "bun": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/node.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/node.cjs"
+        }
+      },
+      "workerd": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/node.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/node.cjs"
+        }
+      },
+      "edge-light": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/node.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/node.cjs"
+        }
+      },
+      "node": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/node.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/node.cjs"
+        }
+      },
+      "default": {
+        "import": {
+          "types": "./types/index.d.ts",
+          "default": "./src/browser.js"
+        },
+        "require": {
+          "types": "./cjs/index.d.cts",
+          "default": "./cjs/browser.cjs"
+        }
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./types/react.d.ts",
+        "default": "./src/react.js"
+      },
+      "require": {
+        "types": "./cjs/react.d.cts",
+        "default": "./cjs/react.cjs"
+      }
+    },
+    "./next": {
+      "import": {
+        "types": "./types/next.d.ts",
+        "default": "./src/next.js"
+      },
+      "require": {
+        "types": "./cjs/next.d.cts",
+        "default": "./cjs/next.cjs"
+      }
+    },
+    "./vue": {
+      "import": {
+        "types": "./types/vue.d.ts",
+        "default": "./src/vue.js"
+      },
+      "require": {
+        "types": "./cjs/vue.d.cts",
+        "default": "./cjs/vue.cjs"
+      }
+    },
+    "./node": {
+      "import": {
+        "types": "./types/node.d.ts",
+        "default": "./src/node.js"
+      },
+      "require": {
+        "types": "./cjs/node.d.cts",
+        "default": "./cjs/node.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "react": [
+        "./types/react.d.ts"
+      ],
+      "next": [
+        "./types/next.d.ts"
+      ],
+      "vue": [
+        "./types/vue.d.ts"
+      ],
+      "node": [
+        "./types/node.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "src",
+    "cjs",
+    "types",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "cjs": "node scripts/cjs.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

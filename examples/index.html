@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Seenlab example</title>
+<!-- Start a local server in the repository's folder (npx serve) and open /examples/ -->
+<button id="signup">Sign up</button>
+<button id="buy">Buy for $49</button>
+<script type="module">
+  import { Seenlab } from '../src/browser.js';
+
+  Seenlab.start('sl_xxxxxxxxxx', { debug: true });
+  document.querySelector('#signup').onclick = () => Seenlab.signup();
+  document.querySelector('#buy').onclick = () => Seenlab.purchase(49, 'USD', 'example-' + Date.now());
+</script>
